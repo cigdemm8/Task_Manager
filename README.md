@@ -5,7 +5,7 @@ Eğitim projesi kapsamında ReactJS ve Tailwind CSS kullanılarak geliştirilmi�
 
 ## 🚀 Canlı Demo
 
-🔗 **https://astounding-heliotrope-d74972.netlify.app*
+🔗 **task8manager.netlify.app*
 
 ---
 

@@ -1,20 +1,11 @@
 # 📋 TaskFlow — Görev Yöneticisi
-
-![TaskFlow Banner](https://via.placeholder.com/800x200/141416/7C3AED?text=TaskFlow+Görev+Yöneticisi)
-
 Eğitim projesi kapsamında ReactJS ve Tailwind CSS kullanılarak geliştirilmiş, tam CRUD özellikli modern bir görev yöneticisi uygulaması.
 
 ---
 
 ## 🚀 Canlı Demo
 
-🔗 **[taskflow-demo.netlify.app](https://your-project.netlify.app)** *(Netlify linki buraya gelecek)*
-
----
-
-## 📸 Ekran Görüntüsü
-
-> *(Projeyi çalıştırdıktan sonra ekran görüntüsü buraya eklenecek)*
+🔗 **https://astounding-heliotrope-d74972.netlify.app*
 
 ---
 
@@ -142,5 +133,5 @@ Proje gereksinimlerini karşılar:
 
 ## 👤 Geliştirici
 
-**Adınız Soyadınız**  
-GitHub: [@kullanici_adin](https://github.com/kullanici_adin)
+**Çiğddem Şengün**  
+GitHub: https://github.com/cigdemm8
